@@ -7,14 +7,14 @@ https://github.com/phinexdaz/fdfs_tracker
 https://github.com/phinexdaz/fdfs_storage
 
 ## 选择2. 使用tobato上传的测试镜像
-* Windows版本(https://cloud.docker.com/swarm/tobato/repository/docker/tobato/centos7_fdfs/general) 
+* [Windows版本(](https://cloud.docker.com/swarm/tobato/repository/docker/tobato/centos7_fdfs/general)
 
 ```
 docker pull tobato/centos7_fdfs
 docker run -it -a stdin --net=host --privileged --name centos7-fastdfs -v centos7_fdfs:latest /usr/sbin/init -D
 ```
 
-* MAC版本(https://cloud.docker.com/swarm/tobato/repository/docker/tobato/centos7_fdfs_mac/general)
+* [MAC版本](https://cloud.docker.com/swarm/tobato/repository/docker/tobato/centos7_fdfs_mac/general)
 
 ```
 docker pull tobato/centos7_fdfs_mac
