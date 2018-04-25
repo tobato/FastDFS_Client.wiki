@@ -23,12 +23,14 @@ tracker和storage都在容器内172.17.0.x网段，tracker配置的地址是容�
 假设容器内地址是172.17.0.2
 
 `sudo ifconfig lo0 alias 172.17.0.2`
+`sudo ifconfig lo0 alias 10.0.75.2`
 
 设置完毕后在客户端访问172.17.0.2:23000时，会转向访问本机的127.0.0.1:23000，这样就搞定了。
 
 测试完毕记得将别名去掉，否则以后访问172.17.0.2都会转向127.0.0.1
 
 `sudo ifconfig lo0 -alias 10.0.75.2`
+`sudo ifconfig lo0 -alias 172.17.0.2`
 
 ## 如果服务未启动
 
