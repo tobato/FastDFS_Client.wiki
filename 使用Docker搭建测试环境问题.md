@@ -29,3 +29,15 @@ tracker和storage都在容器内172.17.0.x网段，tracker配置的地址是容�
 测试完毕记得将别名去掉，否则以后访问172.17.0.2都会转向127.0.0.1
 
 `sudo ifconfig lo0 -alias 10.0.75.2`
+
+## 如果服务未启动
+
+如果服务未启动，执行如下命令
+
+    /usr/bin/fdfs_storaged /etc/fdfs/storage.conf
+    /usr/bin/fdfs_storaged /etc/fdfs/storage.conf
+
+    #查看服务启动情况(23000/22122 端口)
+    netstat -lnp |grep fdfs
+    ps -ef |grep fdfs
+
