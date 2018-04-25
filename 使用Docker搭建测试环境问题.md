@@ -34,7 +34,7 @@ tracker和storage都在容器内172.17.0.x网段，tracker配置的地址是容�
 
 如果服务未启动，执行如下命令
 
-    /usr/bin/fdfs_storaged /etc/fdfs/storage.conf
+    /usr/bin/fdfs_trackerd /etc/fdfs/tracker.conf
     /usr/bin/fdfs_storaged /etc/fdfs/storage.conf
 
     #查看服务启动情况(23000/22122 端口)
