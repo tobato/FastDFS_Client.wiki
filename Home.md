@@ -1,1 +1,1 @@
-Welcome to the FastDFS_Client wiki!
+欢迎访问FastDFS_Client工具主页。
