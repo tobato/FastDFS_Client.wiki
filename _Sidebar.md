@@ -6,6 +6,7 @@
     * [文件下载原理](../wiki/04_download)
     * [文件同步原理](../wiki/05_syn)
     * [服务端文件目录](../wiki/06_path)
+    * [服务端与客户端通讯协议](../wiki/07_proto)
 * FastDFS Client
     * [准备Docker测试镜像](../wiki/准备Docker测试镜像)
     * [使用Docker搭建测试环境问题](../wiki/使用Docker搭建测试环境问题)
