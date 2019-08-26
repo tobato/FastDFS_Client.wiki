@@ -7,7 +7,7 @@ FastDFS架构原理
 * 访问服务器（TrackerServer）
 * 存储服务器（StorageServer）
 
-![架构原理](../resource/images/architecture.png)
+![架构原理](./resource/images/architecture.png)
 
 ## 1. 客户端（Client）
 
