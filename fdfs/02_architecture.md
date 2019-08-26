@@ -7,6 +7,8 @@ FastDFS架构原理
 * 访问服务器（TrackerServer）
 * 存储服务器（StorageServer）
 
+![架构原理](../resource/images/architecture.png)
+
 ## 1. 客户端（Client）
 
 客户端指的是访问FastDFS分布式存储的客户端设备，通常是应用服务器。
