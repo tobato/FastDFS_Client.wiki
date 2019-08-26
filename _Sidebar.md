@@ -1,6 +1,10 @@
 * [首页](../wiki)
 * FastDFS
-    * [概述](../wiki/01_overview)
-    * [架构原理](../wiki/02_architecture)
+    * [FastDFS分布式文件系统概述](../wiki/01_overview)
+    * [FastDFS架构原理](../wiki/02_architecture)
     * [文件上传原理](../wiki/03_upload)
+    * [文件下载原理](../wiki/04_download)
 * FastDFS Client
+    * [准备Docker测试镜像](../wiki/准备Docker测试镜像)
+    * [使用Docker搭建测试环境问题](../wiki/使用Docker搭建测试环境问题)
+    * [版本发布备忘](../wiki/版本发布备忘)

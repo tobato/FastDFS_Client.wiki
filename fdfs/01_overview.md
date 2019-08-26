@@ -1,4 +1,4 @@
-FastDFS概述
+FastDFS分布式文件系统概述
 ----
 
 ## 概述
@@ -13,4 +13,4 @@ FastDFS概述
 
 ## FastDFS与集中存储方案的对比
 
-![FdfsVsNFS](./resource/images/FdfsVsNFS.png)
+![FdfsVsNFS](./resource/images/fdfsVsNFS.png)

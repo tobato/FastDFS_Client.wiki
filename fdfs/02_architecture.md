@@ -33,7 +33,7 @@ StorageServer是数据存储服务器，文件和meta data都保存到存储服�
 
 * 可采用高可用的方式进行数据存储
 
-* FastDFS集群当中StorageServer按组(Group)提供服务，不同组的StorageServer之间不会相互通信，同组内的StorageServer之间会相互连接进行文件同步
+* FastDFS集群当中StorageServer按组(Group/volume)提供服务，不同组的StorageServer之间不会相互通信，同组内的StorageServer之间会相互连接进行文件同步
 
 * Storage server采用binlog文件记录文件上传、删除等更新操作。binlog中只记录文件名，不记录文件内容
 
